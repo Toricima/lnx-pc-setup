@@ -1,5 +1,31 @@
 # pc-setup — CachyOS fresh-install kit
 
+## Getting this folder onto a fresh install
+
+Primary: this folder is a git repo — push it to a **private** remote (e.g. GitHub), then on the new machine:
+
+```fish
+sudo pacman -S --noconfirm git          # only if git is missing
+git clone https://github.com/<you>/pc-setup.git ~/pc-setup
+bash ~/pc-setup/setup.sh
+```
+
+To push it now (one-time):
+
+```fish
+cd ~/pc-setup
+gh repo create pc-setup --private --source=. --push   # with the gh CLI
+# or: create an empty private repo on github.com, then:
+git remote add origin https://github.com/<you>/pc-setup.git
+git push -u origin main
+```
+
+Offline fallback: copy the folder to a USB stick formatted exFAT (`exfatprogs` on the old machine, or format it in Windows), plug it into the new machine and run `bash /run/media/$USER/<usb-label>/pc-setup/setup.sh`.
+
+Keep the repo private or scrub it before making it public — it documents your whole setup. Nothing secret is stored here (OneDrive/rclone tokens live in `~/.config`, not in this repo).
+
+## Running the setup
+
 For a freshly installed CachyOS desktop. Run everything with `bash` (works from fish):
 
 ```fish
