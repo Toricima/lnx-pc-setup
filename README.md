@@ -49,8 +49,7 @@ reboot
 | alsa-scarlett-gui | AUR | mixer GUI for Scarlett 4th gen |
 | zsa-keymapp-bin | AUR | ZSA Keymapp for Moonlander/Voyager/ErgoDox EZ/Planck EZ; udev rules installed by `setup.sh` |
 | protonup-qt | AUR | install/manage GE-Proton builds for Steam |
-| pycharm-community-edition | repo | JetBrains PyCharm Community |
-| clion, rustrover | AUR | JetBrains IDEs; large downloads (~1GB each), so the AUR step takes a while |
+| clion, rustrover, pycharm | AUR | JetBrains IDEs; large downloads (~1GB each), so the AUR step takes a while. `pycharm` is the full (formerly Professional) edition — Community was discontinued by JetBrains |
 | mangohud, lib32-mangohud, goverlay | repos | FPS/overlay (`MANGOHUD=1`), configured via Goverlay |
 | protontricks, gamemode, lib32-gamemode | repos | per-game Windows fixes; CPU boost while gaming |
 | qpwgraph, pavucontrol, easyeffects | repos | PipeWire routing for the Scarlett, volume control, mic EQ/noise gate |

@@ -25,7 +25,6 @@ sudo pacman -S --noconfirm --needed \
   mangohud lib32-mangohud goverlay protontricks gamemode lib32-gamemode \
   qpwgraph pavucontrol easyeffects \
   libreoffice-fresh ttf-liberation noto-fonts 7zip keepassxc \
-  pycharm-community-edition \
   snapper btrfs-assistant pacman-contrib btop fastfetch
 
 # --- 2. yay-bin (AUR helper) --------------------------------------------------
@@ -48,7 +47,7 @@ step "Installing AUR packages"
 # zsa-keymapp-bin   : ZSA Keymapp (Moonlander/Voyager/ErgoDox EZ/Planck EZ)
 # protonup-qt       : install/manage GE-Proton for Steam
 # grub-btrfs-git    : show btrfs snapshots in the GRUB boot menu (rollback)
-# clion, rustrover  : JetBrains IDEs (big downloads ~1GB each)
+# clion, rustrover, pycharm: JetBrains IDEs (big downloads ~1GB each)
 yay -S --noconfirm --needed \
   protonmail-bridge \
   onedrive-abraunegg \
@@ -57,7 +56,8 @@ yay -S --noconfirm --needed \
   protonup-qt \
   grub-btrfs-git \
   clion \
-  rustrover
+  rustrover \
+  pycharm
 
 # --- 4. OneDrive -> ~/one-drive ------------------------------------------------
 step "Configuring OneDrive (syncs to ~/one-drive)"
