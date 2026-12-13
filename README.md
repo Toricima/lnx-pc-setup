@@ -29,11 +29,21 @@ Keep the repo private or scrub it before making it public — it documents your 
 For a freshly installed CachyOS desktop. Run everything with `bash` (works from fish):
 
 ```fish
-bash ~/pc-setup/setup.sh             # core apps, yay, AUR pkgs, OneDrive, Vibe
+bash ~/pc-setup/setup.sh             # TUI: pick package groups, then install
 bash ~/pc-setup/add-ntfs-drives.sh   # mount NTFS data drives under /mnt/
 bash ~/pc-setup/setup-protondrive.sh # mount Proton Drive at ~/protodrive
 reboot
 ```
+
+`setup.sh` opens a checklist (gum) with every package group deselected — pick the ones you want, or choose the `all` row at the top to select everything (`a` also toggles all rows), and confirm. The sudo password is asked once up front and kept alive through the long AUR builds, so nothing re-prompts mid-run. Because sudo needs a terminal, run it interactively or use:
+
+```fish
+bash ~/pc-setup/setup.sh --all           # no TUI: install everything
+bash ~/pc-setup/setup.sh --dry-run       # preview the full plan, install nothing
+bash ~/pc-setup/setup.sh --all --dry-run # same preview (the flags combine)
+```
+
+Groups: core CLI tools, NTFS/rclone plumbing, Steam + gaming stack, Discord, Blender/Godot, PipeWire audio (incl. Scarlett GUI), LibreOffice, KeePassXC, btrfs snapshots, OneDrive, Proton Mail Bridge, ZSA Keymapp + udev, each JetBrains IDE separately (heavy AUR builds), and the Vibe CLI. Selective bits (OneDrive sign-in, udev rules, snapper setup) run only when their group is chosen.
 
 ## What gets installed
 
